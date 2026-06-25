@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Soundtrack of the Soul - Trilha Sonora</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        
+        <nav class="top-nav">
+            <div class="nav-logo">
+                <span class="logo-gemu">GĒMU</span>
+                <span class="logo-sub">PRESENTS:</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">INÍCIO</a></li>
+                <li><a href="sobre-jogo.html">SOBRE O JOGO</a></li>
+                <li class="active"><a href="trilha-sonora.html">TRILHA SONORA</a></li>
+                <li><a href="sobre-nos.html">SOBRE NÓS (GĒMU)</a></li>
+                <li><a href="contato.html">CONTATO</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="search-bar"><input type="text" placeholder="Buscar no sistema..."><span class="material-symbols-outlined">search</span></div>
+                <div class="user-profile"><span class="material-symbols-outlined">account_circle</span></div>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <section class="content-left">
+                <div class="glass-content">
+                    <div class="content-header">
+                        <span class="material-symbols-outlined header-icon">library_music</span>
+                        <h2>TRILHA SONORA</h2>
+                    </div>
+                    <p>A música em nosso jogo não é apenas um plano de fundo, ela é a própria mecânica. Cada faixa foi pensada para simular o estado psicológico do personagem principal:</p>
+                    <ul class="music-list">
+                        <li><strong>♫ Ecos do Bairro (Main Theme):</strong> Uma melodia suave em piano que traz a sensação de isolamento, mas com lampejos de esperança.</li>
+                        <li><strong>♫ Crise de Frequência:</strong> Ritmos acelerados e batidas abafadas que simulam a sensação física de uma crise de ansiedade.</li>
+                        <li><strong>♫ Melodia de Vidro:</strong> Sintetizadores calmos para momentos de introspecção e calmaria mental.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <aside class="sidebar-right">
+                <div class="widget">
+                    <div class="widget-top-icons"><span class="material-symbols-outlined">search</span><span class="material-symbols-outlined">person</span></div>
+                    <h3 class="widget-title">AS ONDAS SONORAS</h3>
+                    <div class="cards-grid">
+                        <div class="sound-card"><div class="card-thumb purple-gradient"></div><p>CÉU NOTURNO</p><div class="card-notes">♪ ♫ ♬</div></div>
+                        <div class="sound-card"><div class="card-thumb green-gradient"></div><p>FLORESTA DE SOM</p><div class="card-notes">♪ ♫ ♬</div></div>
+                        <div class="sound-card"><div class="card-thumb orange-gradient"></div><p>ECOS DO VALE</p><div class="card-notes">♪ ♫ ♬</div></div>
+                    </div>
+                </div>
+                <div class="widget">
+                    <div class="widget-close-btn"><span class="material-symbols-outlined">close</span></div>
+                    <div class="bairro-box">
+                        <div class="bairro-text">
+                            <h3>O BAIRRO SÔNICO</h3>
+                            <p>Um subúrbio acolhedor onde as melodias cotidianas se entrelaçam. Descubra os ritmos da vida de bairro onde segredos musicais estão escondidos.</p>
+                        </div>
+                        <div class="bairro-image-placeholder"></div>
+                    </div>
+                    <div class="hud-player">
+                        <button class="player-btn" id="music-toggle">
+                            <span class="material-symbols-outlined">play_arrow</span>
+                        </button>
+                        <div class="player-title">MENU OST</div>
+                        <div class="player-volume-control">
+                            <span class="material-symbols-outlined">volume_down</span>
+                            <div class="volume-slider"><div class="volume-bar-fill"></div></div>
+                            <span class="material-symbols-outlined">volume_up</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <footer class="bottom-bar">
+            <ul class="footer-links"><li>INÍCIO</li><li>JORNADA</li><li>TRILHA SONORA</li><li>CONTATO</li></ul>
+            <div class="footer-copyright">&copy; GEMU PRESENT: INC.</div>
+            <div class="footer-social-icons"><span class="material-symbols-outlined">smart_display</span><span class="material-symbols-outlined">alternate_email</span><span class="material-symbols-outlined">photo_camera</span></div>
+        </footer>
+    </div>
+    <script src="music.js"></script>
+</body>
+</html>
